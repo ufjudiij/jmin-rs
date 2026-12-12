@@ -1,0 +1,17 @@
+[package]
+name = "jmin-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Noah Bishop"]
+license = "MIT"
+description = "Streaming JSON minifier that preserves key order."
+
+[lib]
+name = "jmin"
+path = "src/lib.rs"
+
+[[bin]]
+name = "jmin"
+path = "src/main.rs"
+
+[dependencies]
